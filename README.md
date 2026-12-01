@@ -94,6 +94,9 @@ A curated contents of things related to Spotify
 #### [Rotule.me](https://rotule.me/)
   The label and playlist are generated from the music genre you listen to the most and some additional characters, such as the percentage of songs from each decade, the favorite songs listened to, the diversity of genres and artists, the dance and the mood of the favorite songs, among other requirements. Made by [Take One Records](https://takeonerecords.com.br/).
 
+#### [mystats.music](https://mystats.music/)
+  Upload your Spotify data export and get your whole listening history as a dashboard: top songs, artists and albums for every year or all time, song-level genres year by year, the record labels behind your music (top labels, a page per label, year by year), a map of where your artists are from, your decades and your listening habits. No login and no Spotify connection; your history is never uploaded to our servers. Try the [live demo](https://mystats.music/stats-preview) first. Made by mystats.music.
+
 ### Papers
 ##### [Music Personalization at Spotify](https://dl.acm.org/doi/abs/10.1145/2959100.2959120)
 ##### [Spotify Me: Facebook-assisted automatic playlist generation](https://ieeexplore.ieee.org/abstract/document/6659258)
