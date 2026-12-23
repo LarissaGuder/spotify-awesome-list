@@ -79,6 +79,9 @@ A curated contents of things related to Spotify
   Export Spotify playlists using the Web API. Made by [Howard Wilson
 ](https://github.com/watsonbox).
 
+#### [Spotify Playlist Exporter](https://scrapingrabbit.com/free-tools/spotify-playlist-exporter)
+  Paste a public playlist link and download the track list as CSV, up to 2,000 tracks. No Spotify login needed. Made by [ScrapingRabbit](https://github.com/scrapingrabbit).
+
 #### [Sort Your Music](http://sortyourmusic.playlistmachinery.com/)
   Sort Your Music lets you sort your playlist based on a number of Echo Nest song attributes. Made by [Paul Lamere](http://twitter.com/plamere) and [Nick Sonneveld](https://twitter.com/sonneveld).
 
